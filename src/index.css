@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    background: #F6EDE4;
+    font-family: 'Manrope', sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Fraunces', serif;
+  }
+}
+
+@layer utilities {
+  @media (prefers-reduced-motion: reduce) {
+    .hover-lift:hover {
+      transform: none !important;
+      box-shadow: none !important;
+    }
+  }
+}
